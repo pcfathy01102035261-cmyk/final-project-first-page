@@ -3,7 +3,7 @@
 Large e-commerce landing page with multiple promotional sections.
 
 ## Preview
-Add a screenshot of the homepage here.
+![Replica Screenshot](assets/screenshots/desktop.png)
 
 ## Description
 A store-style landing page with carousel sections, product blocks, blog cards, delivery information, and footer content.
