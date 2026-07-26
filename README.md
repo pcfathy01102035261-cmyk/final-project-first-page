@@ -2,12 +2,23 @@
 
 Large e-commerce landing page with multiple promotional sections.
 
-## What is here
-- Hero carousel and product banners
-- Categories, blog cards, delivery block, and event cards
-- Footer area with store information and links
+## Preview
+Add a screenshot of the homepage here.
 
-## Notes
-- Built with HTML, CSS, and a little JavaScript
-- Uses Bootstrap and Owl Carousel
-- Focused on recreating a store homepage layout
+## Description
+A store-style landing page with carousel sections, product blocks, blog cards, delivery information, and footer content.
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- Owl Carousel
+
+## Live Demo
+- Add your deployed link here
+
+## Files
+- `index.html`
+- `css/style.css`
+- `js/script.js`
